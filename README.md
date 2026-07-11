@@ -1,3 +1,5 @@
+# 这里有毕业照(ZTZX,2023-2026,910)和海创ZTZX的录取信息,apart.md记录了海创分班考
+
 ```python
 import base64
 import requests
